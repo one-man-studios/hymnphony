@@ -4,6 +4,9 @@ An offline Android music player with visualizers, sound presets & an in-app equa
 
 > **Note from the maintainer** - this fork contains several upgrades and tweaks that may or may not work for you, but give it a try and let me know. Bug reports and suggestions go to the [issue tracker](https://github.com/one-man-studios/hymnphony/issues).
 
+Important Note: Source code is Present in the release.
+Source Code URL: https://github.com/one-man-studios/hymnphony/releases/download/Release/hymnphony-source-v12.zip
+
 ## Showcase
 
 **Visualizer Studio**
