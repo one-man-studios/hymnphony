@@ -14,7 +14,8 @@
 ## What's New (vs. upstream Symphony)
 
 - **Audio Visualizers** - a visualizer studio with **40 reactive modes** (details below), driven by a low-latency, perceptually calibrated analysis engine. Includes a Color &amp; Gradient Studio for designing your own palettes.
-- **Sound Presets** - saveable FX presets (Brightness/VCF, Reverb/REV, Bass/LP, Stereo/STM) with curated categories (Original, Vaporwave, Retrowave, Ultramodern) and **Super Sync**: applying a preset synchronizes the four FX knobs, the in-app equalizer curve, the playback speed and the pitch in one go.
+- **Sound Presets** - saveable FX presets (Brightness/VCF, Reverb/REV, Bass/LP, Stereo/STM) with curated categories (Original, Vaporwave, Retrowave, Ultramodern)
+- **Super Sync**: applying a preset synchronizes the four FX knobs, the in-app equalizer curve, the playback speed and the pitch in one go.
 - **In-App Equalizer** - a full equalizer curve built into the player (no external/system equalizer app needed), alongside playback **Speed** and **Pitch** controls.
 - **Import / Export Backup** - your entire setup (settings, playlists, Wrapped history, lyrics fonts) in a single JSON file that configures the app automatically on import. Media folders are never touched.
 - **Hymnphony Wrapped** - Spotify-Wrapped-style monthly and yearly recaps, 100 % on-device.
@@ -47,7 +48,8 @@ The FX playback engine's `AudioTrack` buffer was cut from 0.5 s to 0.12 s, and t
 
 ### 2. Visualizer studio (40 reactive modes)
 
-Settings → Player → FX Visualizer. 40 hand-built modes - 19 carried over (Raindrop Dot Rings, Magnetic Iron Filings, Tethered Dandelion Seeds, Rippling Sand Dunes, Breathing Honeycomb, Ocean Sine Tides, Radial Sunbeams, Rotating Cross Matrix, Twisting Square Tunnel, Radial Hi-Hat Dandelion, Glowing Tree Rings, Stereo Morphing Capsules, Stained Glass Chord Waves, Spectral Bloom, Aurora Ribbons, Resonant Strings, Plasma Storm, DNA Helix and Spiral Galaxy) plus all 21 modes from the Curated Edition studio (Harmonic Pendulum Wave, Fibonacci Sunflower, Mobius Strip Ribbon, Isometric Equalizer Cubes, Circular LED VU Matrix, Mycelium Branching Web, Event Horizon Tesseract, Black Hole Accretion Disk, Circular Piano Roll Arc, Prism Dispersion Fan, Ink in Water Vortex Rings, Circular Chord Harp, Monochrome Dot Matrix, Serpentine Ribbon Loop, Split Arc Yin-Yang, Op-Art Warped Sphere, Kintsugi Ceramic Seams, Truchet Ribbon Maze, ASCII Density Field, Bridget Riley Op-Wave and Thermal Contour Field). All react live to bass, mids, treble and beats. **Only the selected mode is ever rendered** - exactly one renderer runs per frame - and rendering fully pauses after a short fade-out when nothing is playing, so idle battery cost is zero. The Color &amp; Gradient Studio lets you design the palette (custom gradient with 2-5 stops or a solid tone, four mapping modes, background color, curated presets and a harmonious randomizer). The enable/disable toggle sits below the player's 3-dot menu.
+Settings → Player → FX Visualizer. 40 hand-built modes - All react live to bass, mids, treble and beats. 
+**Only the selected mode is ever rendered** - exactly one renderer runs per frame - and rendering fully pauses after a short fade-out when nothing is playing, so idle battery cost is zero. The Color &amp; Gradient Studio lets you design the palette (custom gradient with 2-5 stops or a solid tone, four mapping modes, background color, curated presets and a harmonious randomizer). The enable/disable toggle sits below the player's 3-dot menu.
 
 ### 3. Hymnphony Wrapped
 
@@ -84,3 +86,5 @@ Settings → Backup &amp; Restore. Export the entire setup - all app settings an
 ## License
 
 [AGPL-3.0](./LICENSE) - same as upstream [Symphony](https://github.com/zyrouge/symphony). Hymnphony is an independent fork maintained by [one-man-studios](https://github.com/one-man-studios); it is not affiliated with or endorsed by the upstream author.
+
+Hope y'all like the upgrades i did. Merry Christmas and Happy Year Guys 🎉🎄.
